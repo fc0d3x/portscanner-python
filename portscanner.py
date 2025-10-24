@@ -27,7 +27,7 @@ def scan_ports(ip: str, ports, timeout: float = 0.5, workers: int = 200):
 # Main function to run the scan
 if __name__ == "__main__":
     target = "x.x.x.x"  # Replace with the target IP
-    ports = range(1, 65536)  # Scan all ports (1 to 65535)
+    ports = range(1, 65535)  # Scan all ports (1 to 65535)
     
     try:
         ip_address(target)  # Validate if the target IP is correct
